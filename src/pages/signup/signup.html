@@ -1,0 +1,242 @@
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Flowbite -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up - StudySync</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <!-- NAVBAR -->
+    <nav class="bg-blue-600 p-4">
+        <div class="flex justify-between items-center">
+            <span class="text-white text-xl font-bold">📚 StudySync</span>
+            <div class="flex gap-6">
+                <a href="../../../index.html" class="text-white hover:underline">Home</a>
+                <a href="../about/about.html" class="text-white hover:underline">About</a>
+                <a href="../contact/contact.html" class="text-white hover:underline">Contact</a>
+            </div>
+            <div class="flex gap-4">
+                <a href="../signin/signin.html" class="text-white border border-white px-3 py-1 rounded hover:bg-white hover:text-blue-600">Sign In</a>
+                <a href="../signup/signup.html" class="bg-white text-blue-600 px-3 py-1 rounded hover:bg-gray-100">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- COMPONENT 1 — HERO -->
+    <section class="bg-blue-700 text-white text-center py-14 px-4">
+        <h1 class="text-3xl font-bold mb-3">Create Your Account</h1>
+        <p class="text-blue-100">Join thousands of students already using StudySync.</p>
+    </section>
+
+    <!-- COMPONENT 2 — ALERT -->
+    <div class="max-w-lg mx-auto mt-6 px-4">
+        <div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded">
+            🎓 Use your university email to get verified instantly.
+        </div>
+    </div>
+
+    <!-- COMPONENT 3 — SIGNUP FORM -->
+    <section class="max-w-lg mx-auto px-4 py-10">
+        <div class="bg-white rounded-lg shadow p-8">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800">Sign Up</h2>
+
+            <!-- SUCCESS MESSAGE -->
+            <div id="successMsg" class="hidden bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mb-4">
+                ✅ Account created successfully! You can now sign in.
+            </div>
+
+            <form onsubmit="return validateSignup()">
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-1">Full Name *</label>
+                    <input type="text" id="name"
+                        placeholder="Enter your full name"
+                        class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <p id="nameError" class="text-red-500 text-xs mt-1 hidden">Name is required.</p>
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-1">University Email *</label>
+                    <input type="email" id="email"
+                        placeholder="yourname@university.edu"
+                        class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <p id="emailError" class="text-red-500 text-xs mt-1 hidden">Valid email is required.</p>
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-1">Password *</label>
+                    <input type="password" id="password"
+                        placeholder="Create a password"
+                        class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <p id="passwordError" class="text-red-500 text-xs mt-1 hidden">Password must be at least 6 characters.</p>
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-1">Confirm Password *</label>
+                    <input type="password" id="confirmPassword"
+                        placeholder="Confirm your password"
+                        class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <p id="confirmPasswordError" class="text-red-500 text-xs mt-1 hidden">Passwords do not match.</p>
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-1">Subject You Need Help With *</label>
+                    <input type="text" id="subject"
+                        placeholder="e.g. Data Structures"
+                        class="w-full border border-gray-300 rounded px-4 py-2 focus:outline-none focus:ring-2 focus:ring-blue-400">
+                    <p id="subjectError" class="text-red-500 text-xs mt-1 hidden">Subject is required.</p>
+                </div>
+
+                <div class="mb-4">
+                    <label class="block text-gray-700 text-sm font-medium mb-2">Study Style *</label>
+                    <div class="flex gap-4">
+                        <label class="flex items-center gap-2 text-gray-600 text-sm">
+                            <input type="radio" name="style" value="morning"> Morning
+                        </label>
+                        <label class="flex items-center gap-2 text-gray-600 text-sm">
+                            <input type="radio" name="style" value="night"> Night
+                        </label>
+                        <label class="flex items-center gap-2 text-gray-600 text-sm">
+                            <input type="radio" name="style" value="flexible"> Flexible
+                        </label>
+                    </div>
+                </div>
+
+                <div class="mb-6">
+                    <label class="flex items-center gap-2 text-gray-600 text-sm">
+                        <input type="checkbox" id="terms">
+                        I agree to the terms and conditions
+                    </label>
+                    <p id="termsError" class="text-red-500 text-xs mt-1 hidden">You must agree to the terms.</p>
+                </div>
+
+                <button type="submit"
+                    class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 w-full">
+                    Create Account
+                </button>
+
+                <!-- ALREADY HAVE ACCOUNT LINK -->
+                <p class="text-center text-sm text-gray-500 mt-4">
+                    Already have an account?
+                    <a href="../signin/signin.html" class="text-blue-600 hover:underline">Sign in</a>
+                </p>
+
+            </form>
+        </div>
+    </section>
+
+    <!-- COMPONENT 4 — BENEFITS -->
+    <section class="max-w-lg mx-auto px-4 py-6">
+        <h2 class="text-xl font-bold mb-4 text-gray-800">Why Join StudySync?</h2>
+        <ul class="space-y-3">
+            <li class="flex items-center gap-3 bg-white rounded-lg shadow px-4 py-3">
+                <span class="text-green-500 font-bold">✓</span>
+                <p class="text-gray-600 text-sm">Get matched with serious study partners instantly</p>
+            </li>
+            <li class="flex items-center gap-3 bg-white rounded-lg shadow px-4 py-3">
+                <span class="text-green-500 font-bold">✓</span>
+                <p class="text-gray-600 text-sm">Track your productivity and academic growth</p>
+            </li>
+            <li class="flex items-center gap-3 bg-white rounded-lg shadow px-4 py-3">
+                <span class="text-green-500 font-bold">✓</span>
+                <p class="text-gray-600 text-sm">Earn credits and level up your academic reputation</p>
+            </li>
+            <li class="flex items-center gap-3 bg-white rounded-lg shadow px-4 py-3">
+                <span class="text-green-500 font-bold">✓</span>
+                <p class="text-gray-600 text-sm">Completely free for all university students</p>
+            </li>
+        </ul>
+    </section>
+
+    <!-- COMPONENT 5 — BADGES -->
+    <section class="max-w-lg mx-auto px-4 py-6 text-center">
+        <h2 class="text-xl font-bold mb-4 text-gray-800">Start Your Journey</h2>
+        <div class="flex justify-center gap-4">
+            <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full text-sm">🟢 Junior</span>
+            <span class="bg-blue-200 text-blue-800 px-4 py-2 rounded-full text-sm">🔵 Tutor</span>
+            <span class="bg-yellow-200 text-yellow-800 px-4 py-2 rounded-full text-sm">🌟 Master</span>
+        </div>
+        <p class="text-gray-500 text-sm mt-3">Sign up today and start as a Junior. Level up as you complete sessions.</p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-700 text-white text-center py-6 mt-10">
+        <p class="text-sm">© 2025 StudySync | Ayesha Zubair & Sirat Jamil | FYP Project</p>
+        <div class="flex justify-center gap-6 mt-3">
+            <a href="../../../index.html" class="text-blue-200 hover:text-white text-sm">Home</a>
+            <a href="../about/about.html" class="text-blue-200 hover:text-white text-sm">About</a>
+            <a href="../contact/contact.html" class="text-blue-200 hover:text-white text-sm">Contact</a>
+        </div>
+    </footer>
+
+    <!-- VALIDATION SCRIPT -->
+    <script>
+        function validateSignup() {
+            let valid = true
+
+            const name = document.getElementById('name').value.trim()
+            const email = document.getElementById('email').value.trim()
+            const password = document.getElementById('password').value.trim()
+            const confirmPassword = document.getElementById('confirmPassword').value.trim()
+            const subject = document.getElementById('subject').value.trim()
+            const terms = document.getElementById('terms').checked
+
+            document.getElementById('nameError').classList.add('hidden')
+            document.getElementById('emailError').classList.add('hidden')
+            document.getElementById('passwordError').classList.add('hidden')
+            document.getElementById('confirmPasswordError').classList.add('hidden')
+            document.getElementById('subjectError').classList.add('hidden')
+            document.getElementById('termsError').classList.add('hidden')
+            document.getElementById('successMsg').classList.add('hidden')
+
+            if (!name) {
+                document.getElementById('nameError').classList.remove('hidden')
+                valid = false
+            }
+            if (!email || !email.includes('@')) {
+                document.getElementById('emailError').classList.remove('hidden')
+                valid = false
+            }
+            if (!password || password.length < 6) {
+                document.getElementById('passwordError').classList.remove('hidden')
+                valid = false
+            }
+            if (password !== confirmPassword) {
+                document.getElementById('confirmPasswordError').classList.remove('hidden')
+                valid = false
+            }
+            if (!subject) {
+                document.getElementById('subjectError').classList.remove('hidden')
+                valid = false
+            }
+            if (!terms) {
+                document.getElementById('termsError').classList.remove('hidden')
+                valid = false
+            }
+
+            if (valid) {
+                document.getElementById('successMsg').classList.remove('hidden')
+                document.getElementById('name').value = ''
+                document.getElementById('email').value = ''
+                document.getElementById('password').value = ''
+                document.getElementById('confirmPassword').value = ''
+                document.getElementById('subject').value = ''
+                document.getElementById('terms').checked = false
+            }
+
+            return false
+        }
+    </script>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+
+
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+<!-- Flowbite -->
+<link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-50">
+
+    <!-- NAVBAR -->
+    <nav class="bg-blue-600 p-4">
+        <div class="flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <span class="text-white text-xl font-bold">📚 StudySync</span>
+            </div>
+            <div class="flex gap-6">
+                <a href="./index.html" class="text-white hover:underline">Home</a>
+                <a href="./src/pages/about/about.html" class="text-white hover:underline">About</a>
+                <a href="./src/pages/contact/contact.html" class="text-white hover:underline">Contact</a>
+            </div>
+            <div class="flex gap-4">
+                <a href="./src/pages/signin/signin.html" class="text-white border border-white px-3 py-1 rounded hover:bg-white hover:text-blue-600">Sign In</a>
+                <a href="./src/pages/signup/signup.html" class="bg-white text-blue-600 px-3 py-1 rounded hover:bg-gray-100">Sign Up</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class="bg-blue-700 text-white text-center py-20 px-4">
+        <h1 class="text-4xl font-bold mb-4">Welcome to StudySync</h1>
+        <p class="text-lg mb-6">AI-Powered Accountable Peer Learning System</p>
+        <p class="mb-8 text-blue-100">Connect with serious study partners, track your progress, and grow academically.</p>
+        <a href="./src/pages/signup/signup.html" class="bg-white text-blue-700 px-6 py-3 rounded font-semibold hover:bg-gray-100">Get Started</a>
+    </section>
+
+    <!-- ALERT COMPONENT -->
+    <div class="max-w-4xl mx-auto mt-6 px-4">
+        <div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded">
+            🎉 StudySync is now live! Sign up today and find your perfect study partner.
+        </div>
+    </div>
+
+    <!-- CARDS SECTION -->
+    <section class="max-w-5xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800">Key Features</h2>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">🤖 AI Peer Matching</h3>
+                <p class="text-gray-600">Get matched with students based on subject and study style.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">📊 Productivity Tracking</h3>
+                <p class="text-gray-600">AI monitors your sessions and gives insights on your progress.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">🏆 Credit System</h3>
+                <p class="text-gray-600">Earn credits for productive sessions and level up your profile.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">✅ Verified Identity</h3>
+                <p class="text-gray-600">University email verification ensures a trusted community.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">📅 Structured Sessions</h3>
+                <p class="text-gray-600">Sessions are planned and tracked for maximum productivity.</p>
+            </div>
+            <div class="bg-white rounded-lg shadow p-6">
+                <h3 class="text-lg font-semibold mb-2">🎯 Goal Setting</h3>
+                <p class="text-gray-600">Set study goals and track your completion rate over time.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- BADGE / REPUTATION LEVELS -->
+    <section class="bg-white py-10 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800">Reputation Levels</h2>
+            <div class="flex gap-4 flex-wrap">
+                <span class="bg-gray-200 text-gray-800 px-4 py-2 rounded-full text-sm font-medium">🟢 Junior</span>
+                <span class="bg-blue-200 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">🔵 Tutor</span>
+                <span class="bg-yellow-200 text-yellow-800 px-4 py-2 rounded-full text-sm font-medium">🌟 Master</span>
+            </div>
+            <p class="text-gray-500 mt-4 text-sm">Complete more sessions to level up your academic reputation.</p>
+        </div>
+    </section>
+
+    <!-- TABLE -->
+    <section class="max-w-5xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800">How We Compare</h2>
+        <div class="overflow-x-auto">
+            <table class="w-full text-sm text-left border border-gray-200">
+                <thead class="bg-blue-600 text-white">
+                    <tr>
+                        <th class="px-4 py-3">Platform</th>
+                        <th class="px-4 py-3">AI Tracking</th>
+                        <th class="px-4 py-3">Peer Matching</th>
+                        <th class="px-4 py-3">Streak System</th>
+                        <th class="px-4 py-3">Verified Identity</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="border-b bg-white">
+                        <td class="px-4 py-3">Discord</td>
+                        <td class="px-4 py-3">❌</td>
+                        <td class="px-4 py-3">❌</td>
+                        <td class="px-4 py-3">❌</td>
+                        <td class="px-4 py-3">❌</td>
+                    </tr>
+                    <tr class="border-b bg-gray-50">
+                        <td class="px-4 py-3">Duolingo</td>
+                        <td class="px-4 py-3">❌</td>
+                        <td class="px-4 py-3">❌</td>
+                        <td class="px-4 py-3">✅</td>
+                        <td class="px-4 py-3">❌</td>
+                    </tr>
+                    <tr class="border-b bg-white font-semibold text-blue-700">
+                        <td class="px-4 py-3">StudySync</td>
+                        <td class="px-4 py-3">✅</td>
+                        <td class="px-4 py-3">✅</td>
+                        <td class="px-4 py-3">✅</td>
+                        <td class="px-4 py-3">✅</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <!-- PROGRESS BARS -->
+    <section class="max-w-4xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800">Platform Stats</h2>
+        <div class="mb-4">
+            <p class="text-sm text-gray-600 mb-1">Active Users</p>
+            <div class="w-full bg-gray-200 rounded-full h-3">
+                <div class="bg-blue-600 h-3 rounded-full" style="width: 70%"></div>
+            </div>
+        </div>
+        <div class="mb-4">
+            <p class="text-sm text-gray-600 mb-1">Sessions Completed</p>
+            <div class="w-full bg-gray-200 rounded-full h-3">
+                <div class="bg-green-500 h-3 rounded-full" style="width: 85%"></div>
+            </div>
+        </div>
+        <div class="mb-4">
+            <p class="text-sm text-gray-600 mb-1">Student Satisfaction</p>
+            <div class="w-full bg-gray-200 rounded-full h-3">
+                <div class="bg-yellow-400 h-3 rounded-full" style="width: 90%"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIAL -->
+    <section class="bg-gray-100 py-10 px-4">
+        <div class="max-w-4xl mx-auto">
+            <h2 class="text-2xl font-bold mb-6 text-gray-800">What Students Say</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <p class="text-gray-600 italic">"StudySync helped me find a study partner who matches my schedule perfectly."</p>
+                    <p class="mt-4 font-semibold text-gray-800">— Ayesha, CS Student</p>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow">
+                    <p class="text-gray-600 italic">"The credit system keeps me motivated to study consistently every week."</p>
+                    <p class="mt-4 font-semibold text-gray-800">— Ali, Software Engineering Student</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION -->
+    <section class="max-w-4xl mx-auto px-4 py-10">
+        <h2 class="text-2xl font-bold mb-6 text-gray-800">Frequently Asked Questions</h2>
+
+        <div class="border rounded-lg mb-3">
+            <button onclick="this.nextElementSibling.classList.toggle('hidden')"
+                class="w-full text-left px-4 py-3 font-medium text-gray-700 hover:bg-gray-50">
+                What is StudySync?
+            </button>
+            <div class="hidden px-4 py-3 text-gray-600 border-t">
+                StudySync is an AI-powered peer learning platform that connects students for structured study sessions.
+            </div>
+        </div>
+
+        <div class="border rounded-lg mb-3">
+            <button onclick="this.nextElementSibling.classList.toggle('hidden')"
+                class="w-full text-left px-4 py-3 font-medium text-gray-700 hover:bg-gray-50">
+                How does peer matching work?
+            </button>
+            <div class="hidden px-4 py-3 text-gray-600 border-t">
+                Our AI matches you based on your subject, skill level, and study style preferences.
+            </div>
+        </div>
+
+        <div class="border rounded-lg mb-3">
+            <button onclick="this.nextElementSibling.classList.toggle('hidden')"
+                class="w-full text-left px-4 py-3 font-medium text-gray-700 hover:bg-gray-50">
+                Is StudySync free to use?
+            </button>
+            <div class="hidden px-4 py-3 text-gray-600 border-t">
+                Yes, StudySync is free for all university students with a valid institutional email.
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="bg-blue-700 text-white text-center py-6 mt-10">
+        <p class="text-sm">© 2025 StudySync | Ayesha Zubair & Sirat Jamil | FYP Project</p>
+        <div class="flex justify-center gap-6 mt-3">
+            <a href="./index.html" class="text-blue-200 hover:text-white text-sm">Home</a>
+            <a href="./src/pages/about/about.html" class="text-blue-200 hover:text-white text-sm">About</a>
+            <a href="./src/pages/contact/contact.html" class="text-blue-200 hover:text-white text-sm">Contact</a>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/flowbite/2.3.0/flowbite.min.js"></script>
+</body>
+</html>
